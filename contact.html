@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -8,7 +9,7 @@
   <style>
     body{
       margin:0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
       background:#0f1115;
       color:#f3f4f6;
       line-height:1.5;
@@ -18,9 +19,22 @@
       background:#151925;
       border-bottom:1px solid rgba(255,255,255,.08);
     }
-    .wrap{max-width:1100px;margin:0 auto;padding:22px}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-    .links a{color:#b7bcc7;margin-left:12px}
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:22px;
+    }
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+    .links a{
+      color:#b7bcc7;
+      margin-left:12px;
+    }
     .links a:hover{color:#fff}
     h1{margin-top:0}
     .card{
@@ -30,16 +44,20 @@
       padding:18px;
       margin-top:16px;
     }
-  .footer-logo{
-  max-width:220px;
-  width:100%;
-  height:auto;
-  margin:0 auto 14px;
-  display:block;
-}
-
+    .footer-logo{
+      max-width:220px;
+      width:100%;
+      height:auto;
+      margin:0 auto 14px;
+      display:block;
+    }
     .muted{color:#b7bcc7}
-    .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+    .row{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
     .chip{
       display:inline-block;
       padding:10px 12px;
@@ -47,12 +65,87 @@
       border:1px solid rgba(255,255,255,.10);
       background:rgba(255,255,255,.04);
     }
+    .section{margin-top:30px}
+    .application-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:18px;
+    }
+    .application-card{
+      display:flex;
+      flex-direction:column;
+    }
+    .application-card h3{
+      margin-top:0;
+      color:#f2e6c9;
+      font-size:22px;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+    }
+    .application-action{
+      margin-top:auto;
+      text-align:center;
+      padding-top:18px;
+    }
+    .apply-btn{
+      display:inline-block;
+      padding:12px 28px;
+      border-radius:999px;
+      background:#6a4e32;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-weight:700;
+      font-size:18px;
+      letter-spacing:.3px;
+      box-shadow:0 8px 20px rgba(0,0,0,.35);
+      transition:all .15s ease;
+    }
+    .apply-btn:hover{
+      filter:brightness(1.08);
+      transform:translateY(-1px);
+    }
+    .form-note{
+      margin-top:12px;
+      color:#b7bcc7;
+      font-size:14px;
+      text-align:center;
+    }
+    .email-link{
+      color:#f2e6c9;
+      text-decoration:underline;
+      font-weight:600;
+    }
+    .divider{
+      border:none;
+      border-top:1px solid rgba(255,255,255,.08);
+      margin:18px 0;
+    }
+    footer{
+      margin-top:40px;
+      padding:20px 12px;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,.08);
+      color:#b7bcc7;
+      font-size:13px;
+    }
+    @media(max-width:700px){
+      .application-grid{
+        grid-template-columns:1fr;
+        gap:4px;
+      }
+      .links{
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+      }
+      .links a{margin-left:0}
+      .apply-btn{
+        padding:12px 20px;
+        font-size:16px;
+      }
+    }
   </style>
 </head>
-<style>
-  .apply-btn { transition: all .15s ease; }
-  .apply-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
-</style>
 
 <body>
 
@@ -60,28 +153,33 @@
   <div class="wrap nav">
     <strong>Heartland Manchester Terriers</strong>
     <nav class="links">
-    <nav>
-  <a href="index.html">Home</a>
-  <a href="foundation.html">Foundation Dogs</a>
-  <a href="history.html">Behind the Pedigree</a>
-  <a href="faq.html">FAQ</a>
-  <a href="gallery.html">Gallery</a>
-  <a href="links.html">Resources</a>
-  <a href="contact.html">Contact</a>
-  <a href="index.html#our-story">Our Story</a>
-</nav>
-
+      <a href="index.html">Home</a>
+      <a href="foundation.html">Foundation Dogs</a>
+      <a href="history.html">Behind the Pedigree</a>
+      <a href="faq.html">FAQ</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="links.html">Resources</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#our-story">Our Story</a>
+    </nav>
   </div>
 </header>
 
 <main class="wrap">
+
   <h1>Contact</h1>
-  <p class="muted">For puppy inquiries, stud inquiries, or general questions.</p>
+  <p class="muted">
+    For puppy inquiries, adult placement opportunities,
+    stud inquiries, or general questions.
+  </p>
 
   <div class="card">
     <h2 style="margin-top:0;">Email</h2>
+
     <p class="chip">
-      <a href="mailto:wendyterrell3@gmail.com">wendyterrell3@gmail.com</a>
+      <a href="mailto:wendyterrell3@gmail.com">
+        wendyterrell3@gmail.com
+      </a>
     </p>
 
     <div class="row">
@@ -90,85 +188,214 @@
     </div>
 
     <p class="muted" style="margin-top:14px;">
-      Tip: When you email, include your location, your experience with the breed, and whether you’re looking for pet,
-      performance, or show potential.
+      Tip: When you email, include your location,
+      your experience with the breed, and what type
+      of Manchester Terrier you are looking for.
     </p>
   </div>
-<section class="section" id="contact-start">
-  <h2>Puppy Inquiry</h2>
 
-  <div class="card">
-    <p style="margin-top:0;">
-      The best way to inquire about a puppy is to complete our Puppy Inquiry Form. This helps us understand your home, goals, and what you’re looking for.
+  <section class="section" id="contact-start">
+
+    <h2>Find Your Manchester Terrier</h2>
+
+    <p class="muted">
+      Whether you are looking for a puppy to raise or
+      an older Manchester Terrier to welcome into your
+      home, we are happy to help you explore your options.
+      Please select the application below that best
+      suits your needs.
     </p>
 
-    <div style="text-align:center;margin:18px 0 6px;">
-      <a class="apply-btn"
-         href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
-         target="_blank"
-         style="
-           display:inline-block;
-           padding:12px 28px;
-           border-radius:999px;
-           background:#6a4e32;
-           color:#f2e6c9;
-           text-decoration:none;
-           font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-           font-weight:700;
-           font-size:18px;
-           letter-spacing:.3px;
-           box-shadow:0 8px 20px rgba(0,0,0,.35);
-         ">
-        Apply for a Puppy
-      </a>
+    <div class="application-grid">
+
+      <!-- PUPPY APPLICATION -->
+
+      <div class="card application-card">
+
+        <h3>Heartland Puppy Application</h3>
+
+        <p style="margin-top:0;">
+          Interested in a puppy from a current or future
+          Heartland Manchester Terriers litter?
+          Please complete our Puppy Inquiry Form to help
+          us understand your home, goals, and what you
+          are looking for in a future companion.
+        </p>
+
+        <p>
+          Our puppy placements are based on compatibility
+          and the best interests of each puppy, rather
+          than a first-come, first-served basis.
+        </p>
+
+        <hr class="divider">
+
+        <p style="color:#b7bcc7;font-size:14px;">
+          Puppies are $2,500 with a $500 deposit once
+          confirmed and the remaining $2,000 due at pickup.
+        </p>
+
+        <div class="application-action">
+          <a class="apply-btn"
+             href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
+             target="_blank"
+             rel="noopener noreferrer">
+            Apply for a Puppy
+          </a>
+
+          <p class="form-note">
+            The application opens in a new tab.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- ADULT PLACEMENT APPLICATION -->
+
+      <div class="card application-card"
+           id="adult-placement">
+
+        <h3>Heartland Adult Placement &amp; Referral Program</h3>
+
+        <p style="margin-top:0;">
+          Looking for an older puppy, adult Manchester
+          Terrier, retired show dog, or retired breeding dog?
+        </p>
+
+        <p>
+          Through our network of respected and professional
+          Manchester Terrier breeders throughout the United
+          States and Canada, we help connect prospective
+          owners with potential placement opportunities.
+        </p>
+
+        <p>
+          Availability, placement fees, and transportation
+          arrangements vary depending on the individual
+          dog and breeder. We encourage applicants to remain
+          flexible, as the right companion may be located
+          outside their immediate area.
+        </p>
+
+        <p style="color:#f2e6c9;font-weight:600;">
+          You do not need to live in Florida to
+          participate in this program.
+        </p>
+
+        <div class="application-action">
+          <a class="apply-btn"
+             href="https://forms.gle/HNHUysgWAb9kXiGT9"
+             target="_blank"
+             rel="noopener noreferrer">
+            Apply for an Older Dog
+          </a>
+
+          <p class="form-note">
+            The application opens in a new tab.
+          </p>
+        </div>
+
+      </div>
+
     </div>
 
-    <p style="margin-top:12px;color:#b7bcc7;font-size:14px;text-align:center;">
-      The form opens in a new tab. We review inquiries carefully and respond as soon as we can.
+  </section>
+
+  <!-- ADULT REFERRAL INFORMATION -->
+
+  <div class="card">
+
+    <h2 style="margin-top:0;color:#f2e6c9;">
+      About Our Adult Placement &amp; Referral Program
+    </h2>
+
+    <p>
+      Raising a young puppy is not the right fit for
+      every household. An older Manchester Terrier
+      may be a wonderful alternative for individuals
+      and families seeking a more mature companion.
     </p>
 
-    <hr style="border:none;border-top:1px solid rgba(255,255,255,.08);margin:18px 0;">
+    <p>
+      Potential placement opportunities may be located
+      anywhere from Florida to California, as well as Canada.
+      Distance does not necessarily have to be a barrier.
+      Flying to pick up your dog, meeting at a mutually
+      convenient location, or coordinating pickup at a
+      dog show are all possibilities worth discussing
+      with the individual breeder.
+    </p>
 
-    <p style="margin:0;">
-      For general questions not answered in our FAQ, you may email:
-      <br>
+    <p>
+      Completed adult placement applications may be shared
+      privately with multiple respected Manchester Terrier
+      breeders to help identify suitable placement
+      opportunities.
+    </p>
+
+    <p class="muted" style="font-size:14px;margin-bottom:0;">
+      Heartland Manchester Terriers serves as a referral
+      resource. Availability is not guaranteed. All final
+      placement decisions, health disclosures, fees,
+      contracts, and transportation arrangements are
+      handled directly between the applicant and the
+      individual breeder or current owner.
+    </p>
+
+  </div>
+
+  <!-- GENERAL QUESTIONS -->
+
+  <div class="card">
+
+    <h2 style="margin-top:0;">General Questions</h2>
+
+    <p>
+      For general questions not answered in our
+      <a href="faq.html" class="email-link">FAQ</a>,
+      or for stud inquiries, you are welcome
+      to contact us directly.
+    </p>
+
+    <p style="margin-bottom:0;">
       <a href="mailto:wendyterrell3@gmail.com"
-         style="color:#f2e6c9;text-decoration:underline;font-weight:600;">
+         class="email-link">
         wendyterrell3@gmail.com
       </a>
     </p>
 
-    <p style="margin-top:12px;color:#b7bcc7;font-size:14px;">
-      Please note: puppies are $2,500 with a $500 deposit once confirmed and the remaining $2,000 due at pickup.
-    </p>
   </div>
-</section>
 
 </main>
-<footer style="
-  margin-top:40px;
-  padding:20px 12px;
-  text-align:center;
-  border-top:1px solid rgba(255,255,255,.08);
-  color:#b7bcc7;
-  font-size:13px;
-">
 
-  <p style="margin:0;">
-    <img src="images/logo.png"
-     alt="Heartland Manchester Terriers logo"
-     class="footer-logo">
+<footer>
 
-  <strong style="color:#f2e6c9;">Heartland Manchester Terriers</strong> 
- <p class="footer-location">AKC Manchester Terrier breeder based in Avon Park, Florida, serving thoughtfully selected homes throughout Florida and beyond.</p>
+  <img src="images/logo.png"
+       alt="Heartland Manchester Terriers logo"
+       class="footer-logo">
 
-</p>
- </p>
- Visitors are invited to learn more about our foundation dogs, explore the history of the breed, and review our approach to breeding and placement. 
- </p>  
-  Whether you are new to Manchester Terriers or deeply familiar with the breed, we welcome you to learn more about the Heartland program.
- </p>
-  
+  <strong style="color:#f2e6c9;">
+    Heartland Manchester Terriers
+  </strong>
+
+  <p class="footer-location">
+    AKC Manchester Terrier breeder based in Avon Park,
+    Florida, serving thoughtfully selected homes
+    throughout Florida and beyond.
+  </p>
+
+  <p>
+    Visitors are invited to learn more about our foundation
+    dogs, explore the history of the breed, and review
+    our approach to breeding and placement.
+  </p>
+
+  <p>
+    Whether you are new to Manchester Terriers or deeply
+    familiar with the breed, we welcome you to learn more
+    about the Heartland program.
+  </p>
+
   <p style="margin:6px 0 0;">
     <a href="mailto:wendyterrell3@gmail.com"
        style="color:#f2e6c9;text-decoration:underline;">
@@ -177,8 +404,10 @@
   </p>
 
   <p style="margin:10px 0 0;font-size:12px;color:#8f95a3;">
-    © 2026 Heartland Manchester Terriers. All rights reserved.
+    &copy; 2026 Heartland Manchester Terriers.
+    All rights reserved.
   </p>
+
 </footer>
 
 </body>
