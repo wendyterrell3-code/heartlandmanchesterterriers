@@ -1,29 +1,47 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
- <title>FAQ | Heartland Manchester Terriers</title>
+  <title>FAQ | Heartland Manchester Terriers</title>
 
   <style>
     body{
       margin:0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
       background:#0f1115;
       color:#f3f4f6;
       line-height:1.5;
     }
 
-    a { color: inherit; }
+    a{color:inherit}
 
     header{
       background:#151925;
       border-bottom:1px solid rgba(255,255,255,.08);
     }
 
-    .wrap{max-width:1100px;margin:0 auto;padding:22px}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-    .links a{color:#b7bcc7;margin-left:12px;text-decoration:none}
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:22px;
+    }
+
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    .links a{
+      color:#b7bcc7;
+      margin-left:12px;
+      text-decoration:none;
+    }
+
     .links a:hover{color:#fff}
 
     h1{margin-top:0}
@@ -44,52 +62,137 @@
       display:block;
     }
 
-    /* FAQ details */
-    details {
-      margin-bottom: 12px;
-      padding: 10px 14px;
-      background: #151925;
-      border-radius: 12px;
-      border: 1px solid rgba(255,255,255,.08);
-    }
-
-    summary {
-      font-weight: 600;
-      cursor: pointer;
-      list-style: none;
-    }
-
-    summary::marker { display: none; }
-
-    details p {
-      margin-top: 10px;
-      color: #b7bcc7;
-    }
-
-    /* "New here" box */
-    .new-here{
-      margin: 18px 0;
-      padding: 14px 16px;
+    details{
+      margin-bottom:12px;
+      padding:10px 14px;
       background:#151925;
-      border-radius: 14px;
-      border: 1px solid rgba(255,255,255,.08);
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,.08);
     }
 
-    /* Highlighted Our Story link */
+    summary{
+      font-weight:600;
+      cursor:pointer;
+      list-style:none;
+    }
+
+    summary::marker{display:none}
+
+    details p{
+      margin-top:10px;
+      color:#b7bcc7;
+    }
+
+    .new-here{
+      margin:18px 0;
+      padding:14px 16px;
+      background:#151925;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.08);
+    }
+
     .new-here a.story-highlight{
-      font-weight: 800;
-      text-decoration: underline;
-      color: #f2e6c9;
-      text-underline-offset: 3px;
+      font-weight:800;
+      text-decoration:underline;
+      color:#f2e6c9;
+      text-underline-offset:3px;
     }
 
     .new-here a.story-highlight:hover{
       color:#ffffff;
     }
 
-    /* Apply button hover */
-    .apply-btn { transition: all .15s ease; }
-    .apply-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+    .apply-btn{
+      display:inline-block;
+      padding:12px 28px;
+      border-radius:999px;
+      background:#6a4e32;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-weight:700;
+      font-size:18px;
+      letter-spacing:.3px;
+      box-shadow:0 8px 20px rgba(0,0,0,.35);
+      transition:all .15s ease;
+    }
+
+    .apply-btn:hover{
+      filter:brightness(1.08);
+      transform:translateY(-1px);
+    }
+
+    .gold-link{
+      color:#f2e6c9;
+      font-weight:600;
+      text-decoration:underline;
+    }
+
+    .divider{
+      border:none;
+      border-top:1px solid rgba(255,255,255,.08);
+      margin:18px 0;
+    }
+
+    .form-note{
+      margin-top:12px;
+      color:#b7bcc7;
+      font-size:14px;
+      text-align:center;
+    }
+
+    .application-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:18px;
+    }
+
+    .application-card{
+      display:flex;
+      flex-direction:column;
+    }
+
+    .application-card h3{
+      margin-top:0;
+      color:#f2e6c9;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:22px;
+    }
+
+    .application-action{
+      margin-top:auto;
+      padding-top:18px;
+      text-align:center;
+    }
+
+    footer{
+      margin-top:40px;
+      padding:20px 12px;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,.08);
+      color:#b7bcc7;
+      font-size:13px;
+    }
+
+    @media(max-width:700px){
+      .application-grid{
+        grid-template-columns:1fr;
+        gap:4px;
+      }
+
+      .links{
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+      }
+
+      .links a{margin-left:0}
+
+      .apply-btn{
+        padding:12px 20px;
+        font-size:16px;
+      }
+    }
   </style>
 </head>
 
@@ -113,200 +216,347 @@
 </header>
 
 <main class="wrap">
+
   <h2>Frequently Asked Questions</h2>
-  <p>Clear, thoughtful answers to common questions about our dogs, breeding practices, and placement process.</p>
+
+  <p>
+    Clear, thoughtful answers to common questions about our
+    dogs, breeding practices, and placement process.
+  </p>
 
   <div class="new-here">
     <p style="margin:0;">
       <strong>New here?</strong>
       Start with
-      <a href="index.html#our-story" class="story-highlight">our story</a>
-      to learn about Heartland Manchester Terriers and how this program began.
+      <a href="index.html#our-story" class="story-highlight">
+        our story
+      </a>
+      to learn about Heartland Manchester Terriers and how
+      this program began.
     </p>
   </div>
 
   <details>
     <summary>What is the price of a puppy?</summary>
+
     <p>
       Puppies from Heartland Manchester Terriers are $2,500.
-      A non-refundable deposit of $500 is required once puppies are confirmed,
-      with the remaining balance of $2,000 due at the time of pickup.
+      A non-refundable deposit of $500 is required once
+      puppies are confirmed, with the remaining balance
+      of $2,000 due at the time of pickup.
     </p>
+
     <p>
-      Pricing reflects careful breeding, comprehensive health testing,
-      responsible puppy raising, and lifetime breeder support.
+      Pricing reflects careful breeding, comprehensive
+      health testing, responsible puppy raising, and
+      lifetime breeder support.
     </p>
   </details>
 
   <details>
     <summary>What ear options are available?</summary>
+
     <p>
-     Correct ears for the Standard variety are the naturally erect ear, the cropped ear or the
-button ear. No preference is given to any of the ear types.  
+      Correct ears for the Standard variety are the naturally
+      erect ear, the cropped ear or the button ear.
+      No preference is given to any of the ear types.
     </p>
+
     <p>
-      Toy Manchester Terriers must have natural, erect ears for conformation showing. Except for size and ear options, there are no differences between
-the Standard and Toy varieties of the Manchester Terrier. The Toy variety is a diminutive
-version of the Standard variety. 
+      Toy Manchester Terriers must have natural, erect ears
+      for conformation showing. Except for size and ear
+      options, there are no differences between the Standard
+      and Toy varieties of the Manchester Terrier.
+      The Toy variety is a diminutive version of the
+      Standard variety.
     </p>
+
     <p>
-      *Ear cropping is optional (only for Standards) and is not required. If a puppy is to be cropped, this must be discussed in advance.
-      Cropping involves additional cost unless the buyer has access to a reputable veterinarian experienced in the procedure.
-      Any ear cropping must comply with local laws and veterinary guidelines.
+      *Ear cropping is optional (only for Standards) and is
+      not required. If a puppy is to be cropped, this must
+      be discussed in advance. Cropping involves additional
+      cost unless the buyer has access to a reputable
+      veterinarian experienced in the procedure.
+      Any ear cropping must comply with local laws and
+      veterinary guidelines.
     </p>
+
     <p>
-      We are happy to discuss ear options, timelines, and expectations so buyers can make an informed decision.
+      We are happy to discuss ear options, timelines, and
+      expectations so buyers can make an informed decision.
     </p>
   </details>
-<details>
-    <summary>What is the difference between a Standard and a Toy?</summary>
-    <p>
-      The Toy variety shall not exceed 12 pounds. The Standard variety shall be over 12 pounds and not exceeding 22 pounds. Dogs weighing over
-22 pounds shall be disqualified (conformation showing). Except for size and ear options, there are no differences between
-the Standard and Toy varieties of the Manchester Terrier. The Toy variety is a diminutive
-version of the Standard variety. 
-    </p>
-  </details>
+
   <details>
-    <summary>What is a Standard Manchester Terrier like to live with?</summary>
+    <summary>
+      What is the difference between a Standard and a Toy?
+    </summary>
+
     <p>
-      Standard Manchester Terriers are intelligent, loyal, and observant dogs that form strong bonds with their people.
-      They are active without being frantic and do best in homes that value structure, engagement, and companionship.
-      While affectionate, they are typically thoughtful rather than indiscriminately social and appreciate clear expectations.
+      The Toy variety shall not exceed 12 pounds.
+      The Standard variety shall be over 12 pounds and
+      not exceeding 22 pounds. Dogs weighing over 22 pounds
+      shall be disqualified (conformation showing).
+      Except for size and ear options, there are no
+      differences between the Standard and Toy varieties
+      of the Manchester Terrier. The Toy variety is a
+      diminutive version of the Standard variety.
     </p>
   </details>
-   <details>
+
+  <details>
+    <summary>
+      What is a Standard Manchester Terrier like to live with?
+    </summary>
+
+    <p>
+      Standard Manchester Terriers are intelligent, loyal,
+      and observant dogs that form strong bonds with their
+      people. They are active without being frantic and
+      do best in homes that value structure, engagement,
+      and companionship. While affectionate, they are
+      typically thoughtful rather than indiscriminately
+      social and appreciate clear expectations.
+    </p>
+  </details>
+
+  <details>
     <summary>Is a Manchester Terrier right for me?</summary>
+
     <p>
-      Manchester Terriers are intelligent, observant, and naturally self-assured dogs who thrive with owners that appreciate a thoughtful, balanced companion. They are athletic and enjoy daily activity, but they are not hyperactive or demanding when their needs are met. Manchester Terriers tend to be loyal and deeply bonded to their people, while remaining neutral and composed around strangers rather than overly social.</p>
-This breed does well in a structured home where expectations are clear and consistency is valued. In Florida, Manchester Terriers adapt well to warm weather thanks to their short coat, though they should always have access to shade, fresh water, and climate-controlled rest during extreme heat. They are well-suited to active households, performance homes, or individuals who enjoy training and engagement without needing a dog that requires constant attention.</p>
-Manchester Terriers are not typically a good fit for homes seeking an indiscriminately friendly or highly dependent dog. They excel with owners who respect their intelligence, independence, and need for both mental and physical stimulation.</p>
- </p>
-   </details>
- <details>
+      Manchester Terriers are intelligent, observant, and
+      naturally self-assured dogs who thrive with owners
+      that appreciate a thoughtful, balanced companion.
+      They are athletic and enjoy daily activity, but they
+      are not hyperactive or demanding when their needs
+      are met. Manchester Terriers tend to be loyal and
+      deeply bonded to their people, while remaining
+      neutral and composed around strangers rather than
+      overly social.
+    </p>
+
+    <p>
+      This breed does well in a structured home where
+      expectations are clear and consistency is valued.
+      In Florida, Manchester Terriers adapt well to warm
+      weather thanks to their short coat, though they
+      should always have access to shade, fresh water,
+      and climate-controlled rest during extreme heat.
+      They are well-suited to active households, performance
+      homes, or individuals who enjoy training and engagement
+      without needing a dog that requires constant attention.
+    </p>
+
+    <p>
+      Manchester Terriers are not typically a good fit for
+      homes seeking an indiscriminately friendly or highly
+      dependent dog. They excel with owners who respect
+      their intelligence, independence, and need for both
+      mental and physical stimulation.
+    </p>
+  </details>
+
+  <details>
     <summary>Do you health test your dogs?</summary>
+
     <p>
-      Yes. All breeding dogs at Heartland Manchester Terriers complete comprehensive health testing appropriate for the breed,
-      with results registered through OFA where applicable. Testing includes genetic screening and clinical evaluations,
-      with additional testing completed as age and circumstance allow.
+      Yes. All breeding dogs at Heartland Manchester
+      Terriers complete comprehensive health testing
+      appropriate for the breed, with results registered
+      through OFA where applicable. Testing includes
+      genetic screening and clinical evaluations,
+      with additional testing completed as age and
+      circumstance allow.
     </p>
   </details>
 
   <details>
     <summary>How often do you have litters?</summary>
+
     <p>
-      Heartland Manchester Terriers is a small, purpose-driven program. Litters are planned selectively and infrequently,
-      with each breeding evaluated individually. Quality, health, and long-term responsibility are prioritized over volume.
+      Heartland Manchester Terriers is a small,
+      purpose-driven program. Litters are planned
+      selectively and infrequently, with each breeding
+      evaluated individually. Quality, health, and
+      long-term responsibility are prioritized over volume.
     </p>
   </details>
 
   <details>
     <summary>How are puppies raised?</summary>
+
     <p>
-      Puppies are raised in a home environment with early socialization and age-appropriate enrichment.
-      Care is taken to support confidence, resilience, and stability during critical developmental periods.
+      Puppies are raised in a home environment with early
+      socialization and age-appropriate enrichment.
+      Care is taken to support confidence, resilience,
+      and stability during critical developmental periods.
     </p>
   </details>
 
   <details>
     <summary>How do you decide puppy placement?</summary>
+
     <p>
-      Placement decisions are made thoughtfully, considering temperament, structure, and the individual goals of each home.
-      While preferences are considered, the priority is matching each puppy to the environment where it is most likely to thrive.
+      Placement decisions are made thoughtfully, considering
+      temperament, structure, and the individual goals
+      of each home. While preferences are considered,
+      the priority is matching each puppy to the environment
+      where it is most likely to thrive.
     </p>
   </details>
 
   <details>
-    <summary>How does your puppy waitlist and placement process work?</summary>
+    <summary>
+      How does your puppy waitlist and placement process work?
+    </summary>
+
     <p>
-      At Heartland Manchester Terriers, puppy placement is not first-come, first-served. Our priority is finding the best possible match between each puppy and their future family.
-We carefully consider each puppy's temperament, personality, and individual needs, along with the prospective family's lifestyle, experience with the breed, and expectations.
-While we maintain a waitlist of approved applicants, placement is not determined solely by the date an application was received. Being on our waitlist does not guarantee a puppy from a particular litter.
-Our goal is to ensure that every puppy is placed in a home where they will thrive and become a cherished member of the family for their lifetime.
+      At Heartland Manchester Terriers, puppy placement
+      is not first-come, first-served. Our priority is
+      finding the best possible match between each puppy
+      and their future family.
+      We carefully consider each puppy's temperament,
+      personality, and individual needs, along with the
+      prospective family's lifestyle, experience with
+      the breed, and expectations.
+      While we maintain a waitlist of approved applicants,
+      placement is not determined solely by the date an
+      application was received. Being on our waitlist
+      does not guarantee a puppy from a particular litter.
+      Our goal is to ensure that every puppy is placed
+      in a home where they will thrive and become a
+      cherished member of the family for their lifetime.
     </p>
   </details>
 
   <details>
     <summary>Are puppies sold with full registration?</summary>
+
     <p>
-      Pet and companion puppies are sold with limited registration. Full registration may be considered after spay or neuter
-      is completed within the timeframe outlined in the purchase contract. Any breeding arrangements are discussed individually.
+      Pet and companion puppies are sold with limited
+      registration. Full registration may be considered
+      after spay or neuter is completed within the
+      timeframe outlined in the purchase contract.
+      Any breeding arrangements are discussed individually.
     </p>
   </details>
 
   <details>
     <summary>What is your spay/neuter policy?</summary>
+
     <p>
-      Spay or neuter timing is based on the health and development of the individual dog and is outlined in the purchase contract.
-      The goal is to support long-term physical well-being while preventing inappropriate breeding.
+      Spay or neuter timing is based on the health and
+      development of the individual dog and is outlined
+      in the purchase contract. The goal is to support
+      long-term physical well-being while preventing
+      inappropriate breeding.
     </p>
   </details>
 
   <details>
     <summary>Do you offer a health guarantee?</summary>
+
     <p>
-      Yes. Puppies are sold with a written health guarantee outlined in the purchase contract.
-      This guarantee reflects responsible breeding practices and reasonable expectations.
+      Yes. Puppies are sold with a written health guarantee
+      outlined in the purchase contract.
+      This guarantee reflects responsible breeding
+      practices and reasonable expectations.
     </p>
   </details>
 
   <details>
-    <summary>What happens if an owner can no longer keep their dog?</summary>
+    <summary>
+      What happens if an owner can no longer keep their dog?
+    </summary>
+
     <p>
-      Any dog bred by Heartland Manchester Terriers must be returned to us or placed with our involvement.
-      This lifetime responsibility ensures no dog from our program is ever left without support.
+      Any dog bred by Heartland Manchester Terriers must
+      be returned to us or placed with our involvement.
+      This lifetime responsibility ensures no dog from
+      our program is ever left without support.
     </p>
   </details>
 
   <details>
     <summary>Do you stay in contact with puppy owners?</summary>
+
     <p>
-      Yes. We value ongoing communication and appreciate updates throughout the dog’s life.
-      Staying in touch helps us support our dogs long-term and informs future breeding decisions.
+      Yes. We value ongoing communication and appreciate
+      updates throughout the dog’s life.
+      Staying in touch helps us support our dogs long-term
+      and informs future breeding decisions.
     </p>
   </details>
 
- <details>
-  <summary>Do you have a puppy contract? Can I see it?</summary>
-
-  <p>
-    Yes. All Heartland Manchester Terriers puppies are placed with a comprehensive Puppy Purchase Agreement designed to protect the puppy, the buyer, and our breeding program.
-  </p>
-
-  <p>
-    While the full contract is provided to approved buyers prior to placing a deposit, we believe in transparency and want families to understand our expectations upfront. Key elements of our agreement typically include:
-  </p>
-
-  <ul>
-    <li>Registration type (Limited or Full, depending on puppy designation)</li>
-    <li>Spay/neuter or breeding terms, as applicable</li>
-    <li>A written health guarantee</li>
-    <li>Right of first refusal if a dog ever needs rehoming</li>
-    <li>A no-resale and no-shelter placement policy</li>
-    <li>Clear buyer responsibilities regarding care, training, and veterinary health</li>
-    <li>A non-refundable deposit policy once a puppy is reserved</li>
-  </ul>
-
-  <p>
-    The final agreement may vary slightly based on whether a puppy is placed as a companion, show, or performance prospect. All terms are reviewed with buyers before any money is exchanged, and signatures are collected only after a match is confirmed.
-  </p>
-
-  <p>
-    Our goal is clarity, fairness, and lifelong accountability for every puppy we produce.
-  </p>
-</details>
-
-  
   <details>
-    <summary>Can you tell me more about the pedigrees behind your dogs?</summary>
+    <summary>Do you have a puppy contract? Can I see it?</summary>
+
     <p>
-      Yes. The pedigrees behind our dogs reflect decades of purposeful breeding by established programs
-      known for correct type, sound movement, and long-term consistency. Rather than focusing on names
-      alone, we evaluate how structure, temperament, and reliability appear repeatedly across generations.
+      Yes. All Heartland Manchester Terriers puppies are
+      placed with a comprehensive Puppy Purchase Agreement
+      designed to protect the puppy, the buyer, and our
+      breeding program.
     </p>
 
-    <p style="color:#b7bcc7;">
-      We’ve written more about the history, influences, and philosophy behind our pedigrees here:
+    <p>
+      While the full contract is provided to approved
+      buyers prior to placing a deposit, we believe in
+      transparency and want families to understand our
+      expectations upfront. Key elements of our agreement
+      typically include:
+    </p>
+
+    <ul>
+      <li>
+        Registration type (Limited or Full, depending
+        on puppy designation)
+      </li>
+      <li>Spay/neuter or breeding terms, as applicable</li>
+      <li>A written health guarantee</li>
+      <li>Right of first refusal if a dog ever needs rehoming</li>
+      <li>A no-resale and no-shelter placement policy</li>
+      <li>
+        Clear buyer responsibilities regarding care,
+        training, and veterinary health
+      </li>
+      <li>
+        A non-refundable deposit policy once a puppy
+        is reserved
+      </li>
+    </ul>
+
+    <p>
+      The final agreement may vary slightly based on
+      whether a puppy is placed as a companion, show,
+      or performance prospect. All terms are reviewed
+      with buyers before any money is exchanged, and
+      signatures are collected only after a match
+      is confirmed.
+    </p>
+
+    <p>
+      Our goal is clarity, fairness, and lifelong
+      accountability for every puppy we produce.
+    </p>
+  </details>
+
+  <details>
+    <summary>
+      Can you tell me more about the pedigrees behind your dogs?
+    </summary>
+
+    <p>
+      Yes. The pedigrees behind our dogs reflect decades
+      of purposeful breeding by established programs
+      known for correct type, sound movement, and
+      long-term consistency. Rather than focusing on
+      names alone, we evaluate how structure, temperament,
+      and reliability appear repeatedly across generations.
+    </p>
+
+    <p>
+      We’ve written more about the history, influences,
+      and philosophy behind our pedigrees here:
     </p>
 
     <p>
@@ -321,80 +571,322 @@ Our goal is to ensure that every puppy is placed in a home where they will thriv
     </p>
   </details>
 
-<section class="section" id="contact-start">
-  <h2>Puppy Inquiry</h2>
 
-  <div class="card">
-    <p style="margin-top:0;">
-      The best way to inquire about a puppy is to complete our Puppy Inquiry Form. This helps us understand your home, goals, and what you’re looking for.
+  <!-- ADULT PLACEMENT AND REFERRAL FAQ -->
+
+  <section id="adult-placement-faq">
+
+    <h2 style="margin-top:32px;color:#f2e6c9;">
+      Adult Placement &amp; Referral Program
+    </h2>
+
+    <p style="color:#b7bcc7;">
+      Learn more about finding an older Manchester Terrier
+      through our network of respected breeders throughout
+      the United States and Canada.
     </p>
 
-    <div style="text-align:center;margin:18px 0 6px;">
-      <a class="apply-btn"
-         href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
-         target="_blank"
-         style="
-           display:inline-block;
-           padding:12px 28px;
-           border-radius:999px;
-           background:#6a4e32;
-           color:#f2e6c9;
-           text-decoration:none;
-           font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-           font-weight:700;
-           font-size:18px;
-           letter-spacing:.3px;
-           box-shadow:0 8px 20px rgba(0,0,0,.35);
-         ">
-        Apply for a Puppy
-      </a>
+    <details>
+      <summary>
+        Do you ever have older or retired Manchester Terriers available?
+      </summary>
+
+      <p>
+        While Heartland Manchester Terriers may not always
+        have older dogs available, we recognize that raising
+        a young puppy is not the right fit for every household.
+      </p>
+
+      <p>
+        Through our Heartland Adult Placement &amp; Referral
+        Program, we help connect prospective owners with
+        respected and professional Manchester Terrier breeders
+        throughout the United States and Canada who may have
+        older puppies, young adults, mature adults, retired
+        show dogs, or retired breeding dogs available.
+      </p>
+
+      <p>
+        If you are interested in an older Manchester Terrier,
+        please complete our separate Adult Placement &amp;
+        Referral Application.
+      </p>
+
+      <p>
+        <a href="contact.html#adult-placement" class="gold-link">
+          Learn more about our Adult Placement &amp; Referral Program
+        </a>
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        How much does an older Manchester Terrier cost?
+      </summary>
+
+      <p>
+        Placement fees vary depending on the individual dog,
+        breeder, and circumstances surrounding the placement.
+        Some breeders may primarily request reimbursement
+        for spaying, neutering, or other related veterinary
+        expenses, while others may establish an individual
+        placement fee.
+      </p>
+
+      <p>
+        There is no standardized placement fee. Applicants
+        should also consider potential transportation
+        expenses when determining their overall budget.
+      </p>
+
+      <p>
+        All fees and financial arrangements are discussed
+        directly with the individual breeder.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        Do I need to live in Florida to participate in the
+        Adult Placement &amp; Referral Program?
+      </summary>
+
+      <p>
+        Absolutely not! Our breeder network extends
+        throughout the United States and Canada.
+      </p>
+
+      <p>
+        Potential placement opportunities may be located
+        anywhere from Florida to California and beyond,
+        including Canada. Transportation options may include
+        driving, flying, meeting at a mutually convenient
+        location, coordinating pickup at a dog show,
+        or arranging professional transportation.
+      </p>
+
+      <p>
+        We encourage applicants to remain flexible and
+        discuss transportation possibilities and expenses
+        directly with the individual breeder. Distance does
+        not necessarily have to be a barrier to finding
+        the right companion.
+      </p>
+    </details>
+
+    <details>
+      <summary>
+        How does the Adult Placement &amp; Referral Program work?
+      </summary>
+
+      <p>
+        Begin by completing our Adult Placement &amp;
+        Referral Application. With your consent, your
+        application may be shared privately with multiple
+        respected Manchester Terrier breeders who may
+        have suitable placement opportunities.
+      </p>
+
+      <p>
+        Heartland Manchester Terriers serves as an initial
+        point of contact and referral resource. Each
+        individual breeder is responsible for their own
+        screening and final placement decisions.
+      </p>
+
+      <p>
+        Health disclosures, fees, contracts, and transportation
+        arrangements are handled directly between the
+        applicant and the individual breeder or current owner.
+      </p>
+
+      <p>
+        Submitting an application does not guarantee placement.
+        We ask applicants to communicate openly about any
+        ongoing placement discussions and notify Heartland
+        if they find a dog or are no longer looking.
+      </p>
+
+      <p>
+        <a href="https://forms.gle/HNHUysgWAb9kXiGT9"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="gold-link">
+          Complete the Adult Placement &amp; Referral Application
+        </a>
+      </p>
+    </details>
+
+  </section>
+
+
+  <!-- APPLICATION OPTIONS -->
+
+  <section class="section" id="contact-start">
+
+    <h2 style="margin-top:32px;">
+      Find Your Manchester Terrier
+    </h2>
+
+    <p style="color:#b7bcc7;">
+      Whether you are looking for a puppy to raise or an
+      older Manchester Terrier to welcome into your home,
+      please select the application that best suits your needs.
+    </p>
+
+    <div class="application-grid">
+
+      <!-- PUPPY APPLICATION -->
+
+      <div class="card application-card">
+
+        <h3>Heartland Puppy Application</h3>
+
+        <p style="margin-top:0;">
+          The best way to inquire about a puppy from a
+          current or future Heartland Manchester Terriers
+          litter is to complete our Puppy Inquiry Form.
+          This helps us understand your home, goals,
+          and what you’re looking for.
+        </p>
+
+        <p>
+          Puppy placements are based on compatibility
+          and the best interests of each puppy, rather
+          than a first-come, first-served basis.
+        </p>
+
+        <p style="color:#b7bcc7;font-size:14px;">
+          Puppies are $2,500 with a $500 deposit once
+          confirmed and the remaining $2,000 due at pickup.
+        </p>
+
+        <div class="application-action">
+
+          <a class="apply-btn"
+             href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
+             target="_blank"
+             rel="noopener noreferrer">
+            Apply for a Puppy
+          </a>
+
+          <p class="form-note">
+            The application opens in a new tab.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- ADULT PLACEMENT APPLICATION -->
+
+      <div class="card application-card">
+
+        <h3>
+          Heartland Adult Placement &amp; Referral Program
+        </h3>
+
+        <p style="margin-top:0;">
+          Looking for an older puppy, adult Manchester
+          Terrier, retired show dog, or retired breeding dog?
+        </p>
+
+        <p>
+          Through our network of respected and professional
+          Manchester Terrier breeders throughout the
+          United States and Canada, we help connect
+          prospective owners with potential placement
+          opportunities.
+        </p>
+
+        <p style="color:#f2e6c9;font-weight:600;">
+          You do not need to live in Florida to
+          participate in this program.
+        </p>
+
+        <div class="application-action">
+
+          <a class="apply-btn"
+             href="https://forms.gle/HNHUysgWAb9kXiGT9"
+             target="_blank"
+             rel="noopener noreferrer">
+            Apply for an Older Dog
+          </a>
+
+          <p class="form-note">
+            The application opens in a new tab.
+          </p>
+
+          <p class="form-note">
+            <a href="contact.html#adult-placement"
+               class="gold-link">
+              Learn more about the program.
+            </a>
+          </p>
+
+        </div>
+
+      </div>
+
     </div>
 
-    <p style="margin-top:12px;color:#b7bcc7;font-size:14px;text-align:center;">
-      The form opens in a new tab. We review inquiries carefully and respond as soon as we can.
+  </section>
+
+
+  <!-- GENERAL QUESTIONS -->
+
+  <div class="card">
+
+    <h2 style="margin-top:0;">General Questions</h2>
+
+    <p>
+      For general questions not answered in our FAQ,
+      you may email:
     </p>
 
-    <hr style="border:none;border-top:1px solid rgba(255,255,255,.08);margin:18px 0;">
-
-    <p style="margin:0;">
-      For general questions not answered in our FAQ, you may email:
-      <br>
+    <p style="margin-bottom:0;">
       <a href="mailto:wendyterrell3@gmail.com"
-         style="color:#f2e6c9;text-decoration:underline;font-weight:600;">
+         class="gold-link">
         wendyterrell3@gmail.com
       </a>
     </p>
 
-    <p style="margin-top:12px;color:#b7bcc7;font-size:14px;">
-      Please note: puppies are $2,500 with a $500 deposit once confirmed and the remaining $2,000 due at pickup.
-    </p>
   </div>
-</section>
 
 </main>
-<footer style="
-  margin-top:40px;
-  padding:20px 12px;
-  text-align:center;
-  border-top:1px solid rgba(255,255,255,.08);
-  color:#b7bcc7;
-  font-size:13px;
-">
 
-  <p style="margin:0;">
-    <img src="images/logo.png"
-     alt="Heartland Manchester Terriers logo"
-     class="footer-logo">
 
-    <strong style="color:#f2e6c9;">Heartland Manchester Terriers</strong> 
- <p class="footer-location">AKC Manchester Terrier breeder based in Avon Park, Florida, serving thoughtfully selected homes throughout Florida and beyond.</p>
+<!-- FOOTER -->
 
-</p>
- </p>
- Visitors are invited to learn more about our foundation dogs, explore the history of the breed, and review our approach to breeding and placement. 
- </p>  
-  Whether you are new to Manchester Terriers or deeply familiar with the breed, we welcome you to learn more about the Heartland program.
- </p>
+<footer>
+
+  <img src="images/logo.png"
+       alt="Heartland Manchester Terriers logo"
+       class="footer-logo">
+
+  <strong style="color:#f2e6c9;">
+    Heartland Manchester Terriers
+  </strong>
+
+  <p class="footer-location">
+    AKC Manchester Terrier breeder based in Avon Park,
+    Florida, serving thoughtfully selected homes
+    throughout Florida and beyond.
+  </p>
+
+  <p>
+    Visitors are invited to learn more about our
+    foundation dogs, explore the history of the breed,
+    and review our approach to breeding and placement.
+  </p>
+
+  <p>
+    Whether you are new to Manchester Terriers or
+    deeply familiar with the breed, we welcome you
+    to learn more about the Heartland program.
+  </p>
+
   <p style="margin:6px 0 0;">
     <a href="mailto:wendyterrell3@gmail.com"
        style="color:#f2e6c9;text-decoration:underline;">
@@ -403,8 +895,10 @@ Our goal is to ensure that every puppy is placed in a home where they will thriv
   </p>
 
   <p style="margin:10px 0 0;font-size:12px;color:#8f95a3;">
-    © 2026 Heartland Manchester Terriers. All rights reserved.
+    &copy; 2026 Heartland Manchester Terriers.
+    All rights reserved.
   </p>
+
 </footer>
 
 </body>
