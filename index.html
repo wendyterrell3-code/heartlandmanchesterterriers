@@ -1,9 +1,10 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
- <title>Heartland Manchester Terriers | AKC Manchester Terrier Breeder</title>
+  <title>Heartland Manchester Terriers | AKC Manchester Terrier Breeder</title>
   <meta name="description" content="Heartland Manchester Terriers — Purpose-Bred Manchester Terriers focused on health, structure, and temperament." />
 
   <style>
@@ -14,65 +15,126 @@
       --muted:#b7bcc7;
       --line:#2a3142;
       --accent:#d4af37;
-      --max: 1100px;
-      --radius: 18px;
+      --max:1100px;
+      --radius:18px;
     }
+
     *{box-sizing:border-box}
+
     body{
       margin:0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
-      background: radial-gradient(1000px 500px at 20% 0%, rgba(212,175,55,.18), transparent 60%), var(--bg);
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+      background:radial-gradient(1000px 500px at 20% 0%,rgba(212,175,55,.18),transparent 60%),var(--bg);
       color:var(--text);
       line-height:1.5;
     }
+
     a{text-decoration:none;color:inherit}
-    .wrap{max-width:var(--max);margin:0 auto;padding:22px}
+
+    .wrap{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:22px;
+    }
+
     header{
-      position:sticky;top:0;z-index:10;
+      position:sticky;
+      top:0;
+      z-index:10;
       background:rgba(15,17,21,.85);
       backdrop-filter:blur(8px);
       border-bottom:1px solid rgba(255,255,255,.08);
     }
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:14px}
-    .brand{font-weight:800;letter-spacing:.3px}
-    .links{display:flex;gap:12px;flex-wrap:wrap}
+
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+    }
+
+    .brand{
+      font-weight:800;
+      letter-spacing:.3px;
+    }
+
+    .links{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
     .links a{
       color:var(--muted);
       padding:8px 10px;
       border-radius:12px;
       font-size:14px;
     }
-    .links a:hover{background:rgba(255,255,255,.06);color:var(--text)}
+
+    .links a:hover{
+      background:rgba(255,255,255,.06);
+      color:var(--text);
+    }
+
     .hero{padding:70px 0 40px}
-    h1{font-size:48px;line-height:1.05;margin:0}
-    .sub{max-width:70ch;color:var(--muted);margin-top:12px}
+
+    h1{
+      font-size:48px;
+      line-height:1.05;
+      margin:0;
+    }
+
+    .sub{
+      max-width:70ch;
+      color:var(--muted);
+      margin-top:12px;
+    }
+
     .btn{
       display:inline-block;
       margin-top:18px;
       padding:12px 16px;
       border-radius:14px;
       font-weight:700;
-      background:linear-gradient(135deg, rgba(212,175,55,.95), rgba(212,175,55,.25));
+      background:linear-gradient(135deg,rgba(212,175,55,.95),rgba(212,175,55,.25));
       color:#111;
     }
+
     .section{margin:50px 0}
+
     .section h2{margin-bottom:12px}
-    .grid{display:grid;gap:16px}
-    @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+
+    .grid{
+      display:grid;
+      gap:16px;
+    }
+
+    @media(min-width:900px){
+      .grid{grid-template-columns:1fr 1fr}
+    }
+
     .card{
       background:rgba(21,25,37,.8);
       border:1px solid rgba(255,255,255,.08);
       border-radius:var(--radius);
       padding:18px;
-     }
-  .footer-logo{
-  max-width:220px;
-  width:100%;
-  height:auto;
-  margin:0 auto 14px;
-  display:block;
-}
- .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    }
+
+    .footer-logo{
+      max-width:220px;
+      width:100%;
+      height:auto;
+      margin:0 auto 14px;
+      display:block;
+    }
+
+    .tags{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:8px;
+    }
+
     .tag{
       font-size:12px;
       padding:6px 10px;
@@ -81,300 +143,601 @@
       color:var(--muted);
       border:1px solid rgba(255,255,255,.1);
     }
-    footer{
-      border-top:1px solid rgba(255,255,255,.08);
-      padding:30px 0;
-      color:var(--muted);
-      font-size:14px;
+
+    .apply-btn{
+      display:inline-block;
+      margin-top:14px;
+      padding:12px 28px;
+      border-radius:999px;
+      background:#6a4e32;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-weight:700;
+      font-size:18px;
+      letter-spacing:.3px;
+      box-shadow:0 8px 20px rgba(0,0,0,.35);
+      transition:all .15s ease;
     }
+
+    .apply-btn:hover{
+      filter:brightness(1.08);
+      transform:translateY(-1px);
+    }
+
+    .referral-card{
+      background:rgba(21,25,37,.8);
+      border:1px solid rgba(191,174,134,.35);
+      border-radius:var(--radius);
+      padding:32px 28px;
+      text-align:center;
+    }
+
+    .referral-label{
+      color:#bfae86;
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      margin:0 0 12px;
+    }
+
+    .referral-title{
+      color:#f2e6c9;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:30px;
+      line-height:1.2;
+      margin:0 0 16px;
+    }
+
+    .referral-content{
+      max-width:780px;
+      margin:0 auto;
+    }
+
+    .referral-tagline{
+      color:#f2e6c9;
+      font-family:'Georgia','Times New Roman',serif;
+      font-size:20px;
+      font-style:italic;
+    }
+
+    .gold-link{
+      color:#f2e6c9;
+      text-decoration:underline;
+      font-weight:600;
+    }
+
+    footer{
+      margin-top:40px;
+      padding:20px 12px;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,.08);
+      color:#b7bcc7;
+      font-size:13px;
+    }
+
+    @media(max-width:700px){
+      .nav{
+        flex-wrap:wrap;
+      }
+
+      .links{
+        gap:4px;
+      }
+
+      .links a{
+        padding:6px 8px;
+        font-size:13px;
+      }
+
+      .referral-card{
+        padding:24px 16px;
+      }
+
+      .referral-title{
+        font-size:25px;
+      }
+
+      .referral-tagline{
+        font-size:18px;
+      }
+
+      .apply-btn{
+        padding:12px 20px;
+        font-size:16px;
+      }
+    }
+
   </style>
 </head>
-<style>
-  .apply-btn {
-    transition: all .15s ease;
-  }
-  .apply-btn:hover {
-    filter: brightness(1.08);
-    transform: translateY(-1px);
-  }
-</style>
 
 <body>
 
 <header>
   <div class="wrap nav">
-    <div class="brand">Heartland Manchester Terriers</div>
-   <nav class="links">
-<nav>
-  <a href="index.html">Home</a>
-  <a href="foundation.html">Foundation Dogs</a>
-  <a href="history.html">Behind the Pedigree</a>
-  <a href="faq.html">FAQ</a>
-  <a href="gallery.html">Gallery</a>
-  <a href="links.html">Resources</a>
-  <a href="contact.html">Contact</a>
-  <a href="index.html#our-story">Our Story</a>
-</nav>
+
+    <div class="brand">
+      Heartland Manchester Terriers
+    </div>
+
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="foundation.html">Foundation Dogs</a>
+      <a href="history.html">Behind the Pedigree</a>
+      <a href="faq.html">FAQ</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="links.html">Resources</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#our-story">Our Story</a>
+    </nav>
 
   </div>
 </header>
 
 <main class="wrap">
 
-<div style="position:relative;text-align:center;margin-bottom:26px;">
+  <!-- HERO IMAGE -->
 
-  <img src="images/hero-fall.png" alt="Heartland Manchester Terriers"
-    style="width:100%;max-height:650px;object-fit:contain;border-radius:20px;background:#151925;display:block;"
-  >
+  <div style="position:relative;text-align:center;margin-bottom:26px;">
 
-<!-- Top Title -->
-<div style="
-  position:absolute;
-  top:10%;
-  left:50%;
-  transform:translateX(-50%);
-  z-index:5;
-  font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-  text-shadow:0 4px 14px rgba(0,0,0,.6);
-  padding:6px 14px;
-">
+    <img src="images/hero-fall.png"
+         alt="Heartland Manchester Terriers"
+         style="
+           width:100%;
+           max-height:650px;
+           object-fit:contain;
+           border-radius:20px;
+           background:#151925;
+           display:block;
+         ">
 
-  <div style="
-    color:#bfae86;
-    font-size:50px;
-    font-weight:700;
-    letter-spacing:2.5px;
-    margin-bottom:2px;
-  ">
-    Heartland
-  </div>
+    <!-- Top Title -->
 
-  <div style="
-    color:#b9a882;
-    font-size:24px;
-    font-weight:500;
-    letter-spacing:1.4px;
-  ">
-    AKC Manchester Terriers
-  </div>
+    <div style="
+      position:absolute;
+      top:10%;
+      left:50%;
+      transform:translateX(-50%);
+      z-index:5;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      text-shadow:0 4px 14px rgba(0,0,0,.6);
+      padding:6px 14px;
+    ">
 
-</div>
+      <div style="
+        color:#bfae86;
+        font-size:50px;
+        font-weight:700;
+        letter-spacing:2.5px;
+        margin-bottom:2px;
+      ">
+        Heartland
+      </div>
 
+      <div style="
+        color:#b9a882;
+        font-size:24px;
+        font-weight:500;
+        letter-spacing:1.4px;
+      ">
+        AKC Manchester Terriers
+      </div>
 
-  <!-- Bottom Tagline -->
-  <div style="
-    position:absolute;
-    bottom:8%;
-    left:50%;
-    transform:translateX(-50%);
-    z-index:5;
-    font-family:'Georgia','Times New Roman',serif;
-    color:#e6dcc2;
-    font-size:20px;
-    font-weight:500;
-    letter-spacing:0.8px;
-    text-shadow:0 3px 10px rgba(0,0,0,.6);
-    padding:4px 10px;
-  ">
-    Preservation-bred AKC Standard Manchester Terriers
-  </div>
-
-</div>
-
-<div style="text-align:center;margin:30px 0;">
-
-  <a href="foundation.html" style="
-    display:inline-block;
-    margin:8px;
-    padding:14px 26px;
-    background:#6a4e32;
-    color:#f2e6c9;
-    text-decoration:none;
-    font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-    font-size:16px;
-    border-radius:30px;
-    letter-spacing:0.8px;
-  ">
-    Meet Our Dogs
-  </a>
-
-  <a href="faq.html" style="
-    display:inline-block;
-    margin:8px;
-    padding:12px 22px;
-    background:#2f3b46;
-    color:#f2e6c9;
-    text-decoration:none;
-    font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-    font-size:16px;
-    border-radius:30px;
-    letter-spacing:0.8px;
-  ">
-    FAQ
-  </a>
-
-  <a href="contact.html" style="
-    display:inline-block;
-    margin:8px;
-    padding:12px 22px;
-    background:#2f3b46;
-    color:#f2e6c9;
-    text-decoration:none;
-    font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-    font-size:16px;
-    border-radius:30px;
-    letter-spacing:0.8px;
-  ">
-    Contact
-  </a>
-
-  <a href="show.html" style="
-    display:inline-block;
-    margin:8px;
-    padding:12px 22px;
-    background:#2f3b46;
-    color:#f2e6c9;
-    text-decoration:none;
-    font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-    font-size:16px;
-    border-radius:30px;
-    letter-spacing:0.8px;
-  ">
-    Show Page
-  </a>
-
-</div>
-
-<section class="story-section" id="our-story">
-  <h2>Our Story</h2>
-
-  <p><strong>Heartland Manchester Terriers</strong> is an AKC preservation breeder of Manchester Terriers located in Avon Park, Florida. Our program is dedicated to producing healthy, well-structured Manchester Terriers with stable temperaments, whether as companions, performance dogs, or show prospects.</p>
-
-  <div class="story-content">
-  <p>Dogs have always been part of my life—long before I ever stepped into the show ring myself.</p>
-
-<p>As a child, I grew up alongside my mom as she showed her first dog, a German Shepherd named Jackie. I was the official leash holder—road-working dogs, watching, learning, and absorbing far more than I realized at the time. Over the years, my mom explored several breeds—Pharaoh Hounds, Borzoi, and eventually Golden Retrievers, which became her forever breed. The dog show world was always there, even when I stepped away to build my own adult life.</p>
-
-<p>I married, raised three incredible children, moved states, built a career in special education, and always had dogs at my side. During those years, I fostered extensively—often taking in long-term shelter dogs that no one else wanted. My daughters and I rehabilitated them, helped them heal, and found them their forever homes. A few, of course, stayed with us.</p>
-
-<p>One of those dogs was Ember.</p>
-
-<p>Ember was a mixed-breed girl who changed my life. I only had her a few short years before she was diagnosed with Cushing’s disease and passed away. Losing her was devastating—but she permanently shaped how I view dogs, responsibility, and health. Her impact is the reason health, longevity, and quality of life are non-negotiable priorities in my program today.</p>
-
-<p>After Ember passed, I didn’t think I could open my heart to another dog. Years later, after relocating to central Florida to be closer to my mom, dogs found their way back into my life in an unexpected way. I began attending shows with my mom during school breaks—watching ringside, observing breeds, and slowly reconnecting with the world I grew up in. One day, she handed me a lead and said, “Watch the others and follow them.” I walked into the ring fully convinced I’d help her dog lose—only to walk out with a major. That moment lit a fire I didn’t know was still there.</p>
-
-<p>When I began searching for <em>my</em> breed, I was deliberate. I wanted a small-to-medium dog—athletic but manageable, healthy, confident, and balanced. I didn’t want a dog that needed to be everyone’s best friend, but one that could move comfortably through the world: steady, self-assured, and neutral. I’m an introvert, and I wanted a dog that fit real life in Florida just as well as it fit the show ring.</p>
-
-<p>That search led me to the Manchester Terrier.</p>
-
-<p>The moment I saw them, I knew. The black and tan, the outline, the presence—it clicked instantly. I researched obsessively, studied the breed, watched countless videos, and learned everything I could. I met several breeders along the way, including Wendy Schober here in Florida, where I was able to see both Standard and Toy Manchester Terriers in person and observe their temperaments and ring presence.</p>
-
-<p>Through my mom, I was introduced to a breeder in Canada whose program and philosophy aligned deeply with my own. From the beginning, I was honest: I was new to showing but serious, committed, and supported by mentorship. After many conversations, videos, and careful evaluation, I chose Evie. And then, trusting a long-term breeding vision, I added Falkor. These were not convenience decisions—they were intentional ones.</p>
-
-<p>Bringing two five-month-old puppies home across borders was just the beginning of a steep learning curve. Training, bonding, socialization, long drives to conformation classes, and constant questions filled those early months. I leaned heavily on mentorship and experience, determined to build well-balanced dogs before ever worrying about ribbons.</p>
-
-<p>Their first shows proved they were more than just promising puppies.</p>
-
-<p>Evie and Falkor quickly began winning—often trading wins back and forth like siblings determined to outdo one another. Although they are <strong>not littermates</strong>, their dynamic felt very much like a sibling rivalry, with each pushing the other to rise to the occasion. Show after show, one would step up, and the other would answer right back. As they matured, so did my handling, refined through observation, repetition, and learning from seasoned professionals in the ring.</p>
-
-<p>December 2024 marked a defining moment at the Manchester National. Both dogs earned their first majors in a single day. Falkor finished his championship at the National with a Best of Winners and Best of Variety Owner-Handler win. Evie earned her first major and Best of Variety Junior Puppy. For someone who had stepped back into showing less than a year earlier, it was surreal—and unforgettable.</p>
-
-<p>In 2025, after settling into my home in <strong>Avon Park, Florida</strong>, with a fully fenced acre designed for dogs to truly live, I returned to the ring with renewed focus. At a major show in Louisville, Evie finished her championship, Falkor earned his majors toward his Grand Championship, and both continued to prove their consistency and quality under multiple judges. Evie later went on the road with my mom, earning multiple group placements.</p>
-
-<p>Heartland is more than a kennel name. It reflects where I live, how I live, and what I believe in here in Florida. It represents space, intention, balance, and heart. It’s a place where dogs are allowed to be dogs—healthy, confident, and well-loved.</p>
-    
-<p><strong>Heartland Manchester Terriers</strong>, based in Avon Park, Florida, is built on patience, mentorship, honesty, and respect—for the dogs, the breed, and the generations to come.</p>
-</div>
-
-
-  
-   <div class>
-  <p> At Heartland, we believe Manchester Terriers should be:
-
-   *Structurally correct and sound in movement
-
-   *Confident, stable, and appropriate in temperament
-
-   *Raised with intention, socialization, and care
-
-   *Placed with owners who value the breed as much as we do.
-<p>
-   </div>
-</section>
-
-
-  <section class="section" id="litters">
-    <h2>Litters</h2>
-    <div class="card">
-      <p><strong>Planned:</strong> Falkor × Evie</p>
-      <p>Status: Current Litter as of Dec. 2026 are all reserved. Next litter is planned for Summer 2027/Early Fall 2027</p>
     </div>
-  </section>
-<section class="section" id="get-started">
-  <h2>Get Started</h2>
 
-  <div class="card" style="text-align:center;">
-    <p style="margin-top:0;">
-      Interested in a Heartland Manchester Terrier? Start here so we can learn about your home, goals, and what you’re looking for.
-    </p>
+    <!-- Bottom Tagline -->
 
-    <a class="apply-btn"
-       href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
-       target="_blank"
-       style="
-         display:inline-block;
-         margin-top:14px;
-         padding:12px 28px;
-         border-radius:999px;
-         background:#6a4e32;
-         color:#f2e6c9;
-         text-decoration:none;
-         font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
-         font-weight:700;
-         font-size:18px;
-         letter-spacing:.3px;
-         box-shadow:0 8px 20px rgba(0,0,0,.35);
-       ">
-      Apply for a Puppy
+    <div style="
+      position:absolute;
+      bottom:8%;
+      left:50%;
+      transform:translateX(-50%);
+      z-index:5;
+      font-family:'Georgia','Times New Roman',serif;
+      color:#e6dcc2;
+      font-size:20px;
+      font-weight:500;
+      letter-spacing:0.8px;
+      text-shadow:0 3px 10px rgba(0,0,0,.6);
+      padding:4px 10px;
+    ">
+      Preservation-bred AKC Standard Manchester Terriers
+    </div>
+
+  </div>
+
+
+  <!-- QUICK NAVIGATION BUTTONS -->
+
+  <div style="text-align:center;margin:30px 0;">
+
+    <a href="foundation.html" style="
+      display:inline-block;
+      margin:8px;
+      padding:14px 26px;
+      background:#6a4e32;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:16px;
+      border-radius:30px;
+      letter-spacing:0.8px;
+    ">
+      Meet Our Dogs
     </a>
 
-    <p style="margin-top:14px; color:#b7bcc7; font-size:14px;">
-      The form opens in a new tab. We review inquiries carefully and respond as soon as we can.
-    </p>
+    <a href="faq.html" style="
+      display:inline-block;
+      margin:8px;
+      padding:12px 22px;
+      background:#2f3b46;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:16px;
+      border-radius:30px;
+      letter-spacing:0.8px;
+    ">
+      FAQ
+    </a>
+
+    <a href="contact.html" style="
+      display:inline-block;
+      margin:8px;
+      padding:12px 22px;
+      background:#2f3b46;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:16px;
+      border-radius:30px;
+      letter-spacing:0.8px;
+    ">
+      Contact
+    </a>
+
+    <a href="show.html" style="
+      display:inline-block;
+      margin:8px;
+      padding:12px 22px;
+      background:#2f3b46;
+      color:#f2e6c9;
+      text-decoration:none;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:16px;
+      border-radius:30px;
+      letter-spacing:0.8px;
+    ">
+      Show Page
+    </a>
+
   </div>
-</section>
 
 
- 
+  <!-- OUR STORY -->
+
+  <section class="story-section" id="our-story">
+
+    <h2>Our Story</h2>
+
+    <p>
+      <strong>Heartland Manchester Terriers</strong> is an AKC preservation breeder of Manchester Terriers located in Avon Park, Florida. Our program is dedicated to producing healthy, well-structured Manchester Terriers with stable temperaments, whether as companions, performance dogs, or show prospects.
+    </p>
+
+    <div class="story-content">
+
+      <p>
+        Dogs have always been part of my life—long before I ever stepped into the show ring myself.
+      </p>
+
+      <p>
+        As a child, I grew up alongside my mom as she showed her first dog, a German Shepherd named Jackie. I was the official leash holder—road-working dogs, watching, learning, and absorbing far more than I realized at the time. Over the years, my mom explored several breeds—Pharaoh Hounds, Borzoi, and eventually Golden Retrievers, which became her forever breed. The dog show world was always there, even when I stepped away to build my own adult life.
+      </p>
+
+      <p>
+        I married, raised three incredible children, moved states, built a career in special education, and always had dogs at my side. During those years, I fostered extensively—often taking in long-term shelter dogs that no one else wanted. My daughters and I rehabilitated them, helped them heal, and found them their forever homes. A few, of course, stayed with us.
+      </p>
+
+      <p>
+        One of those dogs was Ember.
+      </p>
+
+      <p>
+        Ember was a mixed-breed girl who changed my life. I only had her a few short years before she was diagnosed with Cushing’s disease and passed away. Losing her was devastating—but she permanently shaped how I view dogs, responsibility, and health. Her impact is the reason health, longevity, and quality of life are non-negotiable priorities in my program today.
+      </p>
+
+      <p>
+        After Ember passed, I didn’t think I could open my heart to another dog. Years later, after relocating to central Florida to be closer to my mom, dogs found their way back into my life in an unexpected way. I began attending shows with my mom during school breaks—watching ringside, observing breeds, and slowly reconnecting with the world I grew up in. One day, she handed me a lead and said, “Watch the others and follow them.” I walked into the ring fully convinced I’d help her dog lose—only to walk out with a major. That moment lit a fire I didn’t know was still there.
+      </p>
+
+      <p>
+        When I began searching for <em>my</em> breed, I was deliberate. I wanted a small-to-medium dog—athletic but manageable, healthy, confident, and balanced. I didn’t want a dog that needed to be everyone’s best friend, but one that could move comfortably through the world: steady, self-assured, and neutral. I’m an introvert, and I wanted a dog that fit real life in Florida just as well as it fit the show ring.
+      </p>
+
+      <p>
+        That search led me to the Manchester Terrier.
+      </p>
+
+      <p>
+        The moment I saw them, I knew. The black and tan, the outline, the presence—it clicked instantly. I researched obsessively, studied the breed, watched countless videos, and learned everything I could. I met several breeders along the way, including Wendy Schober here in Florida, where I was able to see both Standard and Toy Manchester Terriers in person and observe their temperaments and ring presence.
+      </p>
+
+      <p>
+        Through my mom, I was introduced to a breeder in Canada whose program and philosophy aligned deeply with my own. From the beginning, I was honest: I was new to showing but serious, committed, and supported by mentorship. After many conversations, videos, and careful evaluation, I chose Evie. And then, trusting a long-term breeding vision, I added Falkor. These were not convenience decisions—they were intentional ones.
+      </p>
+
+      <p>
+        Bringing two five-month-old puppies home across borders was just the beginning of a steep learning curve. Training, bonding, socialization, long drives to conformation classes, and constant questions filled those early months. I leaned heavily on mentorship and experience, determined to build well-balanced dogs before ever worrying about ribbons.
+      </p>
+
+      <p>
+        Their first shows proved they were more than just promising puppies.
+      </p>
+
+      <p>
+        Evie and Falkor quickly began winning—often trading wins back and forth like siblings determined to outdo one another. Although they are <strong>not littermates</strong>, their dynamic felt very much like a sibling rivalry, with each pushing the other to rise to the occasion. Show after show, one would step up, and the other would answer right back. As they matured, so did my handling, refined through observation, repetition, and learning from seasoned professionals in the ring.
+      </p>
+
+      <p>
+        December 2024 marked a defining moment at the Manchester National. Both dogs earned their first majors in a single day. Falkor finished his championship at the National with a Best of Winners and Best of Variety Owner-Handler win. Evie earned her first major and Best of Variety Junior Puppy. For someone who had stepped back into showing less than a year earlier, it was surreal—and unforgettable.
+      </p>
+
+      <p>
+        In 2025, after settling into my home in <strong>Avon Park, Florida</strong>, with a fully fenced acre designed for dogs to truly live, I returned to the ring with renewed focus. At a major show in Louisville, Evie finished her championship, Falkor earned his majors toward his Grand Championship, and both continued to prove their consistency and quality under multiple judges. Evie later went on the road with my mom, earning multiple group placements.
+      </p>
+
+      <p>
+        Heartland is more than a kennel name. It reflects where I live, how I live, and what I believe in here in Florida. It represents space, intention, balance, and heart. It’s a place where dogs are allowed to be dogs—healthy, confident, and well-loved.
+      </p>
+
+      <p>
+        <strong>Heartland Manchester Terriers</strong>, based in Avon Park, Florida, is built on patience, mentorship, honesty, and respect—for the dogs, the breed, and the generations to come.
+      </p>
+
+    </div>
+
+    <div>
+
+      <p>
+        At Heartland, we believe Manchester Terriers should be:
+      </p>
+
+      <ul>
+        <li>Structurally correct and sound in movement</li>
+        <li>Confident, stable, and appropriate in temperament</li>
+        <li>Raised with intention, socialization, and care</li>
+        <li>Placed with owners who value the breed as much as we do.</li>
+      </ul>
+
+    </div>
+
+  </section>
+
+
+  <!-- CURRENT AND PLANNED LITTERS -->
+
+  <section class="section" id="litters">
+
+    <h2>Litters</h2>
+
+    <div class="card">
+
+      <p>
+        <strong>Falkor × Evie</strong>
+      </p>
+
+      <p>
+        <strong>Current Litter Status:</strong>
+        All puppies are reserved.
+      </p>
+
+      <p>
+        <strong>Next Planned Litter:</strong>
+        Summer 2027 / Early Fall 2027.
+      </p>
+
+      <p style="color:#b7bcc7;margin-bottom:0;">
+        We welcome inquiries from prospective families
+        interested in future Heartland litters.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ADULT PLACEMENT AND REFERRAL PROGRAM -->
+
+  <section class="section" id="adult-placement">
+
+    <div class="referral-card">
+
+      <p class="referral-label">
+        Introducing Our New Program
+      </p>
+
+      <h2 class="referral-title">
+        Heartland Adult Placement &amp; Referral Program
+      </h2>
+
+      <div class="referral-content">
+
+        <p class="referral-tagline">
+          Sometimes the perfect companion isn't a puppy.
+        </p>
+
+        <p>
+          Raising a young puppy isn't the right fit for
+          every household. For some individuals and
+          families, welcoming an older Manchester Terrier
+          may be a wonderful alternative.
+        </p>
+
+        <p>
+          Through our network of respected and professional
+          Manchester Terrier breeders throughout the
+          United States and Canada, we help connect
+          prospective owners with potential placement
+          opportunities for older puppies, young adults,
+          mature adults, retired show dogs, and retired
+          breeding dogs.
+        </p>
+
+        <p>
+          You do not need to live in Florida to participate.
+          We encourage prospective owners to remain open
+          to opportunities beyond their immediate area,
+          as the right companion may be located in another
+          state or even across the border.
+        </p>
+
+        <p style="
+          color:#f2e6c9;
+          font-weight:600;
+          font-family:'Georgia','Times New Roman',serif;
+          font-size:18px;
+          margin-top:24px;
+        ">
+          The right companion may be closer than you
+          think — or well worth the journey.
+        </p>
+
+        <a class="apply-btn"
+           href="contact.html#adult-placement">
+          Learn More &amp; Apply
+        </a>
+
+        <p style="
+          margin-top:16px;
+          color:#b7bcc7;
+          font-size:14px;
+        ">
+          Available to prospective homes throughout
+          the United States and Canada.
+        </p>
+
+        <p style="
+          color:#b7bcc7;
+          font-size:13px;
+          margin-bottom:0;
+        ">
+          Heartland Manchester Terriers serves as a
+          referral resource. Availability is not guaranteed,
+          and final placement arrangements are handled
+          directly with the individual breeder.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PUPPY APPLICATION -->
+
+  <section class="section" id="get-started">
+
+    <h2>Get Started</h2>
+
+    <div class="card" style="text-align:center;">
+
+      <h3 style="
+        margin-top:0;
+        color:#f2e6c9;
+        font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+        font-size:24px;
+      ">
+        Heartland Puppy Application
+      </h3>
+
+      <p>
+        Interested in a puppy from a current or future
+        Heartland Manchester Terriers litter?
+        Start here so we can learn about your home,
+        goals, and what you’re looking for.
+      </p>
+
+      <p>
+        Our puppy placements are based on compatibility
+        and the best interests of each puppy, rather
+        than a first-come, first-served basis.
+      </p>
+
+      <a class="apply-btn"
+         href="https://docs.google.com/forms/d/e/1FAIpQLSdFrwgoEsrMboqwQTsBiYT7viUyi6e-2KryoACAHA9YzQlpdg/viewform?usp=dialog"
+         target="_blank"
+         rel="noopener noreferrer">
+        Apply for a Puppy
+      </a>
+
+      <p style="
+        margin-top:14px;
+        color:#b7bcc7;
+        font-size:14px;
+      ">
+        The form opens in a new tab. We review inquiries
+        carefully and respond as soon as we can.
+      </p>
+
+      <hr style="
+        border:none;
+        border-top:1px solid rgba(255,255,255,.08);
+        margin:24px 0 18px;
+      ">
+
+      <p style="margin-bottom:0;color:#b7bcc7;font-size:14px;">
+        Looking for an older Manchester Terrier instead?
+        Visit our
+        <a href="contact.html#adult-placement"
+           class="gold-link">
+          Adult Placement &amp; Referral Program.
+        </a>
+      </p>
+
+    </div>
+
+  </section>
 
 </main>
 
-<footer style="
-  margin-top:40px;
-  padding:20px 12px;
-  text-align:center;
-  border-top:1px solid rgba(255,255,255,.08);
-  color:#b7bcc7;
-  font-size:13px;
-">
-  <p style="margin:0;">
-    <div class="show-logo-wrap">
- <img src="images/logo.png"
-     alt="Heartland Manchester Terriers logo"
-     class="footer-logo"
-     style="max-width:220px;">
 
-</div>
+<!-- FOOTER -->
 
-    <strong style="color:#f2e6c9;">Heartland Manchester Terriers</strong> 
- <p class="footer-location">AKC Manchester Terrier breeder based in Avon Park, Florida, serving thoughtfully selected homes throughout Florida and beyond.</p>
+<footer>
 
-</p>
- </p>
- Visitors are invited to learn more about our foundation dogs, explore the history of the breed, and review our approach to breeding and placement. 
- </p>  
-  Whether you are new to Manchester Terriers or deeply familiar with the breed, we welcome you to learn more about the Heartland program.
- </p>
+  <div class="show-logo-wrap">
+
+    <img src="images/logo.png"
+         alt="Heartland Manchester Terriers logo"
+         class="footer-logo"
+         style="max-width:220px;">
+
+  </div>
+
+  <strong style="color:#f2e6c9;">
+    Heartland Manchester Terriers
+  </strong>
+
+  <p class="footer-location">
+    AKC Manchester Terrier breeder based in Avon Park,
+    Florida, serving thoughtfully selected homes
+    throughout Florida and beyond.
+  </p>
+
+  <p>
+    Visitors are invited to learn more about our
+    foundation dogs, explore the history of the breed,
+    and review our approach to breeding and placement.
+  </p>
+
+  <p>
+    Whether you are new to Manchester Terriers or
+    deeply familiar with the breed, we welcome you
+    to learn more about the Heartland program.
+  </p>
+
   <p style="margin:6px 0 0;">
     <a href="mailto:wendyterrell3@gmail.com"
        style="color:#f2e6c9;text-decoration:underline;">
@@ -383,11 +746,11 @@
   </p>
 
   <p style="margin:10px 0 0;font-size:12px;color:#8f95a3;">
-    © 2026 Heartland Manchester Terriers. All rights reserved.
+    &copy; 2026 Heartland Manchester Terriers.
+    All rights reserved.
   </p>
-</footer>
 
+</footer>
 
 </body>
 </html>
-
