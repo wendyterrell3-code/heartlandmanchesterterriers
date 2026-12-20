@@ -1,30 +1,53 @@
+
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Resources | Heartland Manchester Terriers</title>
+  <meta name="description" content="Manchester Terrier breed resources, health testing, training information, and recommended puppy and dog supplies from Heartland Manchester Terriers." />
 
-    <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=2">
 
- <style>
+  <style>
     body{
       margin:0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
       background:#0f1115;
       color:#f3f4f6;
       line-height:1.5;
     }
+
     a{text-decoration:none;color:inherit}
+
     header{
       background:#151925;
       border-bottom:1px solid rgba(255,255,255,.08);
     }
-    .wrap{max-width:1100px;margin:0 auto;padding:22px}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-    .links a{color:#b7bcc7;margin-left:12px}
+
+    .wrap{
+      max-width:1100px;
+      margin:0 auto;
+      padding:22px;
+    }
+
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      flex-wrap:wrap;
+    }
+
+    .links a{
+      color:#b7bcc7;
+      margin-left:12px;
+    }
+
     .links a:hover{color:#fff}
+
     h1{margin-top:0}
+
     .card{
       background:#151925;
       border:1px solid rgba(255,255,255,.08);
@@ -32,16 +55,24 @@
       padding:18px;
       margin-top:16px;
     }
-  .footer-logo{
-  max-width:220px;
-  width:100%;
-  height:auto;
-  margin:0 auto 14px;
-  display:block;
-}
+
+    .footer-logo{
+      max-width:220px;
+      width:100%;
+      height:auto;
+      margin:0 auto 14px;
+      display:block;
+    }
 
     .muted{color:#b7bcc7}
-    .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+
+    .row{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
+
     .chip{
       display:inline-block;
       padding:10px 12px;
@@ -49,132 +80,454 @@
       border:1px solid rgba(255,255,255,.10);
       background:rgba(255,255,255,.04);
     }
+
+    .gold-link{
+      color:#f2e6c9;
+      font-weight:600;
+      text-decoration:underline;
+      text-underline-offset:3px;
+    }
+
+    .gold-link:hover{color:#ffffff}
+
+    .shopping-shortcut{
+      margin:20px 0;
+      padding:16px 18px;
+      background:#151925;
+      border:1px solid rgba(242,230,201,.25);
+      border-radius:14px;
+    }
+
+    .shopping-shortcut p{
+      margin:6px 0 0;
+      color:#b7bcc7;
+    }
+
+    #puppy-supplies{
+      margin-top:36px;
+      scroll-margin-top:24px;
+    }
+
+    .shopping-title{
+      color:#f2e6c9;
+      font-family:'Palatino Linotype','Book Antiqua',Palatino,serif;
+      font-size:30px;
+      margin-bottom:12px;
+    }
+
+    .affiliate-disclosure{
+      background:#151925;
+      border-left:3px solid #6a4e32;
+      border-radius:8px;
+      padding:14px 16px;
+      margin:20px 0;
+      color:#b7bcc7;
+      font-size:14px;
+    }
+
+    .affiliate-disclosure p{
+      margin:6px 0;
+    }
+
+    .supply-category{
+      background:#151925;
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:14px;
+      padding:16px 18px;
+      margin-bottom:14px;
+    }
+
+    .supply-category summary{
+      cursor:pointer;
+      font-weight:700;
+      font-size:19px;
+      color:#f2e6c9;
+    }
+
+    .category-intro{
+      color:#b7bcc7;
+      font-size:15px;
+      margin:14px 0;
+    }
+
+    .product-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:16px;
+      margin-top:16px;
+    }
+
+    .product-card{
+      background:#0f1115;
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:12px;
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+    }
+
+    .product-card h3{
+      color:#f2e6c9;
+      font-size:18px;
+      margin:0 0 6px;
+    }
+
+    .product-subtitle{
+      color:#b7bcc7;
+      font-size:14px;
+      margin:0 0 12px;
+    }
+
+    .product-description{
+      color:#d1d5db;
+      font-size:15px;
+      margin:0 0 18px;
+    }
+
+    .product-action{
+      margin-top:auto;
+    }
+
+    .amazon-btn{
+      display:inline-block;
+      background:#6a4e32;
+      color:#f2e6c9;
+      padding:10px 20px;
+      border-radius:999px;
+      font-weight:700;
+      text-decoration:none;
+      transition:all .15s ease;
+    }
+
+    .amazon-btn:hover{
+      filter:brightness(1.12);
+      transform:translateY(-1px);
+    }
+
+    .shopping-note{
+      font-size:14px;
+      color:#b7bcc7;
+      margin-top:20px;
+    }
+
+    footer{
+      margin-top:40px;
+      padding:20px 12px;
+      text-align:center;
+      border-top:1px solid rgba(255,255,255,.08);
+      color:#b7bcc7;
+      font-size:13px;
+    }
+
+    @media(max-width:700px){
+      .product-grid{
+        grid-template-columns:1fr;
+      }
+
+      .shopping-title{
+        font-size:25px;
+      }
+
+      .links{
+        display:flex;
+        flex-wrap:wrap;
+        gap:10px;
+      }
+
+      .links a{
+        margin-left:0;
+      }
+    }
   </style>
 </head>
-<style>
-  .apply-btn { transition: all .15s ease; }
-  .apply-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
-</style>
 
 <body>
 
 <header>
   <div class="wrap nav">
     <strong>Heartland Manchester Terriers</strong>
-    <nav class="links">
-    <nav>
-  <a href="index.html">Home</a>
-  <a href="foundation.html">Foundation Dogs</a>
-  <a href="history.html">Behind the Pedigree</a>
-  <a href="faq.html">FAQ</a>
-  <a href="gallery.html">Gallery</a>
-  <a href="links.html">Resources</a>
-  <a href="contact.html">Contact</a>
-  <a href="index.html#our-story">Our Story</a>
-</nav>
 
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="foundation.html">Foundation Dogs</a>
+      <a href="history.html">Behind the Pedigree</a>
+      <a href="faq.html">FAQ</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="links.html">Resources</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html#our-story">Our Story</a>
+    </nav>
   </div>
 </header>
 
-  <main>
+<main>
   <div class="page-container">
 
     <h1 class="page-title">Resources</h1>
+
     <p class="page-subtitle">
-      Trusted links and references we recommend for learning more about Manchester Terriers.
+      Trusted educational resources and practical product
+      recommendations for Manchester Terrier owners,
+      prospective families, and dog enthusiasts.
     </p>
 
-  <div class="content-section card">
-  <h2 class="section-title">Breed &amp; Standard</h2>
-
-  <ul class="resource-list">
-    <li>
-      <a href="https://www.americanmanchester.org/" target="_blank" rel="noopener">
-        Manchester Terrier Club of America
+    <div class="shopping-shortcut">
+      <a href="#puppy-supplies" class="gold-link">
+        Preparing for a new puppy? Explore our recommended supplies &darr;
       </a>
-      <small>The national breed club for Manchester Terriers.</small>
-    </li>
+      <p>
+        Helpful recommendations for new puppy families
+        and experienced dog owners alike.
+      </p>
+    </div>
 
-    <li>
-      <a href="https://www.akc.org/dog-breeds/manchester-terrier-standard/" target="_blank" rel="noopener">
-        AKC: Standard Manchester Terrier (Breed Info &amp; Standard)
-      </a>
-      <small>Official AKC breed page and breed standard reference.</small>
-    </li>
-  </ul>
-</div>
+    <!-- BREED AND STANDARD -->
 
+    <div class="content-section card">
+      <h2 class="section-title">Breed &amp; Standard</h2>
 
-  <div class="content-section card">
-  <h2 class="section-title">Health &amp; Testing</h2>
+      <ul class="resource-list">
+        <li>
+          <a href="https://www.americanmanchester.org/"
+             target="_blank" rel="noopener">
+            Manchester Terrier Club of America
+          </a>
+          <small>
+            The national breed club for Manchester Terriers.
+          </small>
+        </li>
 
-  <ul class="resource-list">
-    <li>
-      <a href="https://ofa.org/" target="_blank" rel="noopener">
-        OFA – Orthopedic Foundation for Animals
-      </a>
-      <small>Searchable database for health testing results.</small>
-    </li>
+        <li>
+          <a href="https://www.akc.org/dog-breeds/manchester-terrier-standard/"
+             target="_blank" rel="noopener">
+            AKC: Standard Manchester Terrier (Breed Info &amp; Standard)
+          </a>
+          <small>
+            Official AKC breed page and breed standard reference.
+          </small>
+        </li>
+      </ul>
+    </div>
 
-    <li>
-      <a href="https://www.akc.org/expert-advice/health/" target="_blank" rel="noopener">
-        AKC Health Resources
-      </a>
-      <small>General AKC health guidance and articles.</small>
-    </li>
-  </ul>
-</div>
+    <!-- HEALTH AND TESTING -->
 
-<div class="content-section card">
-  <h2 class="section-title">Training &amp; Enrichment</h2>
+    <div class="content-section card">
+      <h2 class="section-title">Health &amp; Testing</h2>
 
-  <ul class="resource-list">
-    <li>
-      <a href="https://www.akc.org/expert-advice/training/" target="_blank" rel="noopener">
-        AKC Training Resources
-      </a>
-      <small>Training articles and guidance from AKC.</small>
-    </li>
+      <ul class="resource-list">
+        <li>
+          <a href="https://ofa.org/"
+             target="_blank" rel="noopener">
+            OFA &ndash; Orthopedic Foundation for Animals
+          </a>
+          <small>
+            Searchable database for health testing results.
+          </small>
+        </li>
 
-    <li>
-      <a href="https://www.akc.org/sports/" target="_blank" rel="noopener">
-        AKC Sports &amp; Events
-      </a>
-      <small>Great overview of sports and titles for active dogs.</small>
-    </li>
-  </ul>
-</div>
+        <li>
+          <a href="https://www.akc.org/expert-advice/health/"
+             target="_blank" rel="noopener">
+            AKC Health Resources
+          </a>
+          <small>
+            General AKC health guidance and articles.
+          </small>
+        </li>
+      </ul>
+    </div>
 
+    <!-- TRAINING AND ENRICHMENT -->
+
+    <div class="content-section card">
+      <h2 class="section-title">Training &amp; Enrichment</h2>
+
+      <ul class="resource-list">
+        <li>
+          <a href="https://www.akc.org/expert-advice/training/"
+             target="_blank" rel="noopener">
+            AKC Training Resources
+          </a>
+          <small>
+            Training articles and guidance from AKC.
+          </small>
+        </li>
+
+        <li>
+          <a href="https://www.akc.org/sports/"
+             target="_blank" rel="noopener">
+            AKC Sports &amp; Events
+          </a>
+          <small>
+            Great overview of sports and titles for active dogs.
+          </small>
+        </li>
+      </ul>
+    </div>
+
+    <!-- RECOMMENDED PUPPY AND DOG SUPPLIES -->
+
+    <section id="puppy-supplies">
+
+      <h2 class="shopping-title">
+        Heartland's Recommended Puppy &amp; Dog Supplies
+      </h2>
+
+      <p class="muted">
+        Bringing home a new Manchester Terrier puppy is an
+        exciting experience, but knowing what to purchase
+        can sometimes feel overwhelming.
+      </p>
+
+      <p class="muted">
+        We have created this resource to help families
+        select practical, appropriate supplies for their
+        puppies and adult dogs. Our goal is to help you
+        prepare for your dog's arrival without purchasing
+        unnecessary items.
+      </p>
+
+      <p class="muted">
+        This collection will continue to grow as we add
+        products and recommendations to support dogs
+        throughout every stage of life.
+      </p>
+
+      <!-- AMAZON AFFILIATE DISCLOSURE -->
+
+      <div class="affiliate-disclosure">
+        <strong>Affiliate Disclosure</strong>
+
+        <p>
+          As an Amazon Associate I earn from qualifying purchases.
+        </p>
+
+        <p>
+          Some links on this page are affiliate links.
+          Heartland Manchester Terriers may earn a small
+          commission from qualifying purchases at no
+          additional cost to you.
+        </p>
+
+        <p>
+          You are under no obligation to purchase through
+          these links or from any particular retailer.
+        </p>
+      </div>
+
+      <!-- FOOD AND FEEDING ESSENTIALS -->
+
+      <details class="supply-category" open>
+
+        <summary>Food &amp; Feeding Essentials</summary>
+
+        <p class="category-intro">
+          Proper nutrition is an important part of healthy
+          growth and development. We encourage families
+          to maintain their puppy's familiar diet during
+          the transition into their new home and introduce
+          any dietary changes gradually.
+        </p>
+
+        <div class="product-grid">
+
+          <!-- PRODUCT: PURINA PRO PLAN PUPPY -->
+
+          <article class="product-card">
+
+            <h3>
+              Purina Pro Plan Sensitive Skin &amp; Stomach Puppy
+            </h3>
+
+            <p class="product-subtitle">
+              Salmon &amp; Rice Formula
+            </p>
+
+            <p class="product-description">
+              A puppy formula designed to support healthy
+              growth and development, with salmon and rice.
+              This is an option for families considering
+              a puppy food formulated with sensitive skin
+              and digestive needs in mind.
+            </p>
+
+            <div class="product-action">
+              <a class="amazon-btn"
+                 href="https://link.amazon/B00JK9KZI"
+                 target="_blank"
+                 rel="sponsored noopener noreferrer">
+                View on Amazon (paid link) &rarr;
+              </a>
+            </div>
+
+          </article>
+
+          <!-- ADD MORE FOOD PRODUCTS HERE -->
+
+        </div>
+
+      </details>
+
+      <!-- ADD MORE SUPPLY CATEGORIES HERE -->
+
+      <p class="shopping-note">
+        Every dog is an individual. Product suitability
+        may vary depending on age, size, health, temperament,
+        and individual needs. Consult your veterinarian
+        regarding nutrition and health-related decisions.
+        Always supervise puppies with new toys, chews,
+        and equipment.
+      </p>
+
+      <p class="shopping-note">
+        Heartland puppy families will receive additional
+        guidance and recommendations specific to their
+        puppy before going home.
+      </p>
+
+      <p>
+        <a href="faq.html" class="gold-link">
+          &larr; Return to Frequently Asked Questions
+        </a>
+      </p>
+
+    </section>
 
   </div>
 </main>
 
-  <footer style="
-  margin-top:40px;
-  padding:20px 12px;
-  text-align:center;
-  border-top:1px solid rgba(255,255,255,.08);
-  color:#b7bcc7;
-  font-size:13px;
-">
-  <p style="margin:0;">
-    <div class="show-logo-wrap">
-<img src="images/logo.png"
-     alt="Heartland Manchester Terriers logo"
-     class="footer-logo"
-     style="max-width:220px;">
+<!-- FOOTER -->
 
-</div>
+<footer>
 
-    <strong style="color:#f2e6c9;">Heartland Manchester Terriers</strong> 
- <p class="footer-location">AKC Manchester Terrier breeder based in Avon Park, Florida, serving thoughtfully selected homes throughout Florida and beyond.</p>
+  <div class="show-logo-wrap">
+    <img src="images/logo.png"
+         alt="Heartland Manchester Terriers logo"
+         class="footer-logo">
+  </div>
 
-</p>
- </p>
- Visitors are invited to learn more about our foundation dogs, explore the history of the breed, and review our approach to breeding and placement. 
- </p>  
-  Whether you are new to Manchester Terriers or deeply familiar with the breed, we welcome you to learn more about the Heartland program.
- </p>
+  <strong style="color:#f2e6c9;">
+    Heartland Manchester Terriers
+  </strong>
+
+  <p class="footer-location">
+    AKC Manchester Terrier breeder based in Avon Park,
+    Florida, serving thoughtfully selected homes
+    throughout Florida and beyond.
+  </p>
+
+  <p>
+    Visitors are invited to learn more about our foundation
+    dogs, explore the history of the breed, and review our
+    approach to breeding and placement.
+  </p>
+
+  <p>
+    Whether you are new to Manchester Terriers or deeply
+    familiar with the breed, we welcome you to learn more
+    about the Heartland program.
+  </p>
+
   <p style="margin:6px 0 0;">
     <a href="mailto:wendyterrell3@gmail.com"
        style="color:#f2e6c9;text-decoration:underline;">
@@ -183,8 +536,10 @@
   </p>
 
   <p style="margin:10px 0 0;font-size:12px;color:#8f95a3;">
-    © 2026 Heartland Manchester Terriers. All rights reserved.
+    &copy; 2026 Heartland Manchester Terriers.
+    All rights reserved.
   </p>
+
 </footer>
 
 </body>
